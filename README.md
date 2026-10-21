@@ -19,6 +19,8 @@ Protocol-focused blockchain engineer specializing in DeFi integrations and devel
 
 **Currently:** Blockchain Engineer at **[DeFiConnectCredit](https://github.com/DefiConnect01)** Production DeFi integration (Aave v3, Uniswap v3/v4, Curve, GMX). Security reviews, testing infrastructure, gas optimization.
 
+**Security research:** Competing as **faruukku**: 6 paid findings on HackenProof (2 Critical, 2 High), plus paid results on Sherlock and CodeHawks. [Track record](https://gist.github.com/Leihyn/21b162b807d335ee3fc1a6e2c32c2061)
+
 **Background:** [Uniswap Hook Incubator (UHI7)](https://uniswap.org) Graduate | [School of Solana](https://ackee.xyz) Student | Core Protocol Engineer at [TruthBounty](https://truthbounty.xyz)
 
 ---
@@ -108,11 +110,22 @@ Property-backed stablecoin with dual-token architecture (Property NFTs + yield-b
 
 ## Achievements
 
+### Security Contests (as [faruukku](https://gist.github.com/Leihyn/21b162b807d335ee3fc1a6e2c32c2061))
+
+- **HackenProof: 6 paid findings (2 Critical, 2 High, 2 Medium)** - Programs include Astros, Calyx, TipRun, Rain USDR and Sundial DualDefense. Rank 243, "First Blood" achievement. [Profile](https://hackenproof.com/hackers/faruukku)
+- **CodeHawks: Valid Medium, BattleChain Confidence Pools (Jul 2026)** - Paid 0.13 ETH for a role-collapse bug. #23 on the 12-month leaderboard. [Profile](https://profiles.cyfrin.io/u/faruukku)
+- **Sherlock: Paid placement, XRP Ledger contest (Apr 2026)** - Rank #81. [Profile](https://audits.sherlock.xyz/watson/faruukku)
+
+### Hackathons
+
 - **Winner, Solana Privacy Hackathon** - Privacy Chronicles: Glass Wallet interactive comic
 - **Content Creation Track Winner, Zypherpunk Hackathon** - Privacy Chronicles: 5-episode ZK privacy series (70+ pages)
 - **2nd Place, Seedify Hackathon** - TruthBounty prediction market reputation protocol
-- **Uniswap Hook Incubator (UHI7) Graduate** - 15% acceptance rate, built Sentiment dynamic fee hook
 - **Presenter, Hedera Web3 Africa Hackathon** - Presented Comic Pad to 200+ developers
+
+### Engineering
+
+- **Uniswap Hook Incubator (UHI7) Graduate** - 15% acceptance rate, built Sentiment dynamic fee hook
 - **3 critical vulnerabilities caught pre-deployment** at DeFiConnectCredit with 95%+ test coverage
 - **35% gas cost reduction** via assembly optimization in production contracts
 - **Mentored 15+ blockchain developers** through code reviews and workshops
