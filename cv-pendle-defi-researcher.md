@@ -21,7 +21,7 @@ PROFESSIONAL EXPERIENCE
 -----------------------
 
 BLOCKCHAIN / FULL STACK ENGINEER
-DeFiConnectCredit | January 2025 - Present
+DeFiConnectCredit | January 2025 - August 2026
 
 Protocol Research & Analysis:
 - Conduct deep-dive research into Aave v3 interest rate models, risk parameters, and liquidation mechanics to inform production integration architecture

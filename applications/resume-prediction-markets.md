@@ -88,7 +88,7 @@ AI-powered DeFi protocol with autonomous hedging strategies.
 
 ## Professional Experience
 
-### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - Architected DeFi systems integrating Aave v3, Uniswap v3, GMX, Curve with 99.9% uptime
 - Established Foundry testing framework with 95%+ coverage

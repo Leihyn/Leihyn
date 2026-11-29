@@ -79,7 +79,7 @@ Won content creation competition for technical articles explaining zero-knowledg
 
 ## Professional Experience
 
-### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - Architected modular smart contract systems integrating Aave v3, Uniswap v3, GMX perpetuals, and Curve pools
 - Established Foundry testing framework with 95%+ coverage, identifying 3 critical vulnerabilities pre-deployment

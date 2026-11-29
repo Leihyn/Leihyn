@@ -36,7 +36,7 @@ Content creator with hands-on experience building AI-generated visual series fro
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Remote | Jun 2024 - Present
+### Blockchain Engineer | DeFiConnectCredit | Remote | Jun 2024 - Aug 2026
 
 - Fully remote, async-first workflow for 1.5+ years
 - High attention to detail: identifies critical issues in complex systems before they reach production

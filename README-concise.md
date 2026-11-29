@@ -17,7 +17,7 @@
 
 Protocol-focused blockchain engineer specializing in DeFi integrations and developer education. I build production systems from smart contracts to full-stack applications, and translate complex protocols into content developers actually use.
 
-**Currently:** Blockchain / Full Stack Engineer at **[DeFiConnectCredit](https://github.com/DefiConnect01)** - Building production DeFi integrations (Aave v3, Uniswap v3/v4, Curve, GMX). Leading architecture review and internal documentation.
+**Currently:** Smart Contract Security Intern at **[Kann Audits](https://kannaudits.com)**, reviewing DeFi smart contracts as part of the audit team. Previously Blockchain / Full Stack Engineer at **[DeFiConnectCredit](https://github.com/DefiConnect01)** (2024 to 2026): built production DeFi integrations (Aave v3, Uniswap v3/v4, Curve, GMX), led architecture review and internal documentation.
 
 **Background:** [Uniswap Hook Incubator (UHI7)](https://uniswap.org) Graduate | [School of Solana](https://ackee.xyz) Student | Core Protocol Engineer at [TruthBounty](https://truthbounty.xyz)
 
@@ -75,7 +75,11 @@ Interactive 12-page comic exploring how public wallets expose users to MEV attac
 
 ## Experience
 
-**Blockchain / Full Stack Engineer** @ [DeFiConnectCredit](https://github.com/DefiConnect01) | Jan 2025 - Present
+**Smart Contract Security Intern** @ [Kann Audits](https://kannaudits.com) | Nov 2026 - Present
+- Review DeFi smart contracts as part of the audit team (client work confidential)
+- File findings with runnable Foundry proofs of concept
+
+**Blockchain / Full Stack Engineer** @ [DeFiConnectCredit](https://github.com/DefiConnect01) | Jan 2025 - Aug 2026
 - Integrating Aave v3, Uniswap v3/v4, Curve, GMX in production
 - Leading architecture review and internal documentation
 - Building reusable contract libraries and integration SDKs

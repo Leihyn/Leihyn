@@ -45,7 +45,12 @@ Full-stack blockchain engineer specializing in **DeFi infrastructure**, **predic
 
 ## Professional Experience
 
-### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Smart Contract Security Intern | Kann Audits | Remote | Nov 2026 – Present
+
+- Review DeFi smart contracts as part of the audit team (client work confidential)
+- File findings with runnable Foundry proofs of concept, reviewed by the client's developers
+
+### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - Architected modular smart contract systems integrating Aave v3, Uniswap v3, GMX perpetuals, and Curve pools with 99.9% uptime
 - Implemented cross-chain asset management reducing bridging latency by 40% through optimized validator infrastructure

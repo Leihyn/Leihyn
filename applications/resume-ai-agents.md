@@ -75,7 +75,7 @@ Cross-chain swap SDK with autonomous monitoring and refund execution.
 
 ## Professional Experience
 
-### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - Architected modular smart contract systems integrating Aave v3, Uniswap v3, GMX, Curve with 99.9% uptime
 - **Built deployment automation suite** cutting deployment time from 2 hours to 15 minutes

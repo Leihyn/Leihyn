@@ -51,7 +51,7 @@ I build on L2s and turn what I learn into content people actually understand. Wo
 
 ## Engineering Experience
 
-**Blockchain / Full Stack Engineer** | DeFiConnectCredit | Jan 2025 - Present
+**Blockchain / Full Stack Engineer** | DeFiConnectCredit | Jan 2025 - Aug 2026
 - Integrate Aave V3, Uniswap V3/V4, Curve, and GMX into production DeFi applications
 - Deploy and maintain smart contracts across Ethereum, Base, Arbitrum, and Optimism
 - Build reusable contract libraries and developer SDKs with 70KB+ documentation

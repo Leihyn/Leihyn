@@ -31,7 +31,7 @@ Full-stack Web3 engineer specializing in middleware, SDK development, and develo
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Jan 2025 - Present
+### Blockchain Engineer | DeFiConnectCredit | Jan 2025 - Aug 2026
 
 - Architected modular frontend components for multi-protocol DeFi dashboard integrating Aave v3, Uniswap v3/v4, Curve, and GMX
 - Built reusable React hooks and TypeScript utilities for wallet connection, transaction signing, and contract interactions across 4 DeFi protocols

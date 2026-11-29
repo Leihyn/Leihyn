@@ -36,7 +36,7 @@ Two hackathon wins in content creation + real protocol work. Most privacy devs c
 
 ## The Intro (60 seconds)
 
-> "I'm a blockchain engineer focused on DeFi protocol integration and smart contract security — currently building production integrations at DeFiConnectCredit with Aave, Uniswap v4, and Curve.
+> "I'm a blockchain engineer focused on DeFi protocol integration and smart contract security — most recently building production integrations at DeFiConnectCredit with Aave, Uniswap v4, and Curve.
 >
 > Privacy became a focus for me while working in DeFi. You see MEV extraction happening in real-time and you realize the transparency that makes blockchains trustless is the same thing that makes users exploitable. That pushed me to build Nocturne — a ZK privacy protocol on Solana with stealth addresses and Merkle-based privacy pools.
 >

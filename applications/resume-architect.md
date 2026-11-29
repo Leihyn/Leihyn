@@ -45,7 +45,7 @@ Blockchain architect with deep expertise across L1/L2 ecosystems, specializing i
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - Architected modular smart contract systems integrating Aave v3, Uniswap v3, GMX perpetuals, and Curve pools, documenting architecture decisions and trade-offs
 - Designed cross-chain asset management infrastructure reducing bridging latency by 40%

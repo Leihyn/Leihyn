@@ -31,7 +31,7 @@ Solidity engineer with production experience integrating Aave v3, Uniswap v3/v4,
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Jan 2025 - Present
+### Blockchain Engineer | DeFiConnectCredit | Jan 2025 - Aug 2026
 
 - Architected modular smart contract systems integrating **Aave v3, Uniswap v3/v4, Curve, and GMX** in production
 - Established Foundry testing framework with **95%+ code coverage** including fuzz testing and fork testing against mainnet state

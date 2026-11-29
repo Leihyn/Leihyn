@@ -17,9 +17,9 @@
 
 Protocol-focused blockchain engineer specializing in DeFi integrations and developer education. I build production systems from smart contracts to full-stack applications, and translate complex protocols into content developers actually use.
 
-**Currently:** Blockchain Engineer at **[DeFiConnectCredit](https://github.com/DefiConnect01)** Production DeFi integration (Aave v3, Uniswap v3/v4, Curve, GMX). Security reviews, testing infrastructure, gas optimization.
+**Currently:** Smart Contract Security Intern at **[Kann Audits](https://kannaudits.com)**, reviewing DeFi smart contracts as part of the audit team. Previously Blockchain Engineer at **[DeFiConnectCredit](https://github.com/DefiConnect01)** (2024 to 2026): Production DeFi integration (Aave v3, Uniswap v3/v4, Curve, GMX). Security reviews, testing infrastructure, gas optimization.
 
-**Security research:** Competing as **faruukku**: 6 paid findings on HackenProof (2 Critical, 2 High), plus paid results on Sherlock and CodeHawks. [Track record](https://gist.github.com/Leihyn/21b162b807d335ee3fc1a6e2c32c2061)
+**Security research:** Competing as **faruukku**: 9 paid findings on HackenProof (2 Critical, 5 High, 2 Medium), plus paid results on Sherlock and CodeHawks. [Track record](https://gist.github.com/Leihyn/21b162b807d335ee3fc1a6e2c32c2061)
 
 **Background:** [Uniswap Hook Incubator (UHI7)](https://uniswap.org) Graduate | [School of Solana](https://ackee.xyz) Student | Core Protocol Engineer at [TruthBounty](https://truthbounty.xyz)
 
@@ -112,7 +112,7 @@ Property-backed stablecoin with dual-token architecture (Property NFTs + yield-b
 
 ### Security Contests (as [faruukku](https://gist.github.com/Leihyn/21b162b807d335ee3fc1a6e2c32c2061))
 
-- **HackenProof: 6 paid findings (2 Critical, 2 High, 2 Medium)** - Programs include Astros, Calyx, TipRun, Rain USDR and Sundial DualDefense. Rank 243, "First Blood" achievement. [Profile](https://hackenproof.com/hackers/faruukku)
+- **HackenProof: 9 paid findings (2 Critical, 5 High, 2 Medium)** - Paid programs include TipRun, 0xMarkets and RAIN-USDR. "First Blood" achievement. [Profile](https://hackenproof.com/hackers/faruukku)
 - **CodeHawks: Valid Medium, BattleChain Confidence Pools (Jul 2026)** - Paid 0.13 ETH for a role-collapse bug. #23 on the 12-month leaderboard. [Profile](https://profiles.cyfrin.io/u/faruukku)
 - **Sherlock: Paid placement, XRP Ledger contest (Apr 2026)** - Rank #81. [Profile](https://audits.sherlock.xyz/watson/faruukku)
 
@@ -146,7 +146,11 @@ Property-backed stablecoin with dual-token architecture (Property NFTs + yield-b
 
 ## Experience
 
-**Blockchain Engineer** @ [DeFiConnectCredit](https://github.com/DefiConnect01) | Jan 2025 - Present
+**Smart Contract Security Intern** @ [Kann Audits](https://kannaudits.com) | Nov 2026 - Present
+- Review DeFi smart contracts as part of the audit team (client work confidential)
+- File findings with runnable Foundry proofs of concept
+
+**Blockchain Engineer** @ [DeFiConnectCredit](https://github.com/DefiConnect01) | Jan 2025 - Aug 2026
 - Production DeFi integration: Aave v3, Uniswap v3/v4, Curve, GMX
 - Foundry testing framework with 95%+ coverage, 3 critical vulnerabilities caught pre-deployment
 - 35% gas cost reduction through assembly optimization

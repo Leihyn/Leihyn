@@ -51,7 +51,7 @@ All 11 public repositories include comprehensive README files, tutorials, and co
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - Built production integrations with Aave v3, Uniswap v3, GMX, and Curve, gaining deep understanding of protocol mechanics
 - Created technical documentation explaining architecture decisions, trade-offs, and implementation details

@@ -20,7 +20,7 @@
 Protocol focused blockchain engineer specializing in **DeFi integrations**, **stablecoin infrastructure**, and **cross-chain applications**. I build production-grade decentralized systems from smart contracts to full-stack applications, with emphasis on security, scalability, and developer experience.
 
 🔭 **Currently:**
-- 🏗️ Blockchain / Full Stack Engineer at **DeFiConnectCredit** Integrating Aave v3, Uniswap v3/v4, Curve, GMX
+- 🔐 Smart Contract Security Intern at **Kann Audits** Reviewing DeFi smart contracts as part of the audit team
 - 🎓 Graduate of **Uniswap Hook Incubator (UHI7)** Built modular DeFi extensions
 - 📚 Student at **School of Solana (Ackee Blockchain)** Mastering Rust & Anchor framework
 
@@ -448,7 +448,11 @@ University of Ibadan, College of Medicine | Graduated 2024
 
 ## 💼 Professional Experience
 
-**Blockchain / Full Stack Engineer** @ DeFiConnectCredit | Jan 2025 - Present
+**Smart Contract Security Intern** @ Kann Audits | Nov 2026 - Present
+- Reviewing DeFi smart contracts as part of the audit team (client work confidential)
+- Filing findings with runnable Foundry proofs of concept
+
+**Blockchain / Full Stack Engineer** @ DeFiConnectCredit | Jan 2025 - Aug 2026
 - Integrating Aave v3, Uniswap v3/v4, Curve v1/v2, GMX Perpetuals in production
 - Building reusable contract libraries reducing partner integration time by 60%
 - Leading API/SDK development for external partner integrations

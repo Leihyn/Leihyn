@@ -55,7 +55,7 @@ SDK enabling swaps across 6 blockchains. HTLC protocol, chain-specific adapters,
 
 ## Experience
 
-**Blockchain Engineer** | DeFiConnectCredit | Jan 2025 - Present
+**Blockchain Engineer** | DeFiConnectCredit | Jan 2025 - Aug 2026
 - Integrating Aave v3, Uniswap v3/v4, Curve, GMX in production
 - Cut deployment time from 2 hours to 15 minutes with automation
 - 95%+ test coverage, 35% gas cost reduction through optimization

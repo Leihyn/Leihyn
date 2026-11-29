@@ -7,7 +7,7 @@
 ## Your Intro (30-45 seconds)
 
 - Name: Onatola Timilehin (Leihyn)
-- Current role: Blockchain / Full Stack Engineer at DeFiConnectCredit — integrating Aave V3, Uniswap, Curve, and GMX in production
+- Previous role (Jun 2024 to Aug 2026): Blockchain / Full Stack Engineer at DeFiConnectCredit — integrated Aave V3, Uniswap, Curve, and GMX in production
 - Graduated from Uniswap Hook Incubator (UHI7) — 15% acceptance rate, built Sentiment, a dynamic fee hook for Uniswap V4
 - Studying at Cyfrin Updraft for DeFi security and auditing
 - Why Decentralized Masters: You build AND teach DeFi. Privacy Chronicles (70-page comic explaining ZK proofs) won content creation at Zypherpunk Hackathon. You translate complex protocols into stories people understand.

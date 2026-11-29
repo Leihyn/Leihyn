@@ -31,7 +31,7 @@ Security-focused blockchain engineer with production experience testing oracle-d
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Jan 2025 - Present
+### Blockchain Engineer | DeFiConnectCredit | Jan 2025 - Aug 2026
 
 - Established Foundry testing framework with **95%+ code coverage** across multi-protocol integration suite (Aave v3, Uniswap v3/v4, Curve, GMX)
 - Identified and resolved **3 critical vulnerabilities** pre-deployment through systematic security review, including oracle manipulation and reentrancy vectors

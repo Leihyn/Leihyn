@@ -74,7 +74,7 @@ Production SDK for atomic swaps across 6 blockchains with HTLC architecture.
 
 ## Professional Experience
 
-### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Blockchain / Full Stack Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - **Architected modular DeFi systems** integrating Aave v3, Uniswap v3, GMX perpetuals, and Curve pools with 99.9% uptime
 - Implemented cross-chain asset management reducing bridging latency by 40%

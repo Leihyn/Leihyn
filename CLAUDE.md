@@ -43,9 +43,12 @@ When creating or editing guides:
 
 ## Tech Context
 
-**Current Role**: Blockchain / Full Stack Engineer at DeFiConnectCredit
-- Integrating Aave V3, Uniswap V3/V4, Curve, GMX in production
-- Building reusable contract libraries and SDKs
+**Current Role**: Smart Contract Security Intern at Kann Audits (since Nov 2026)
+- Reviewing DeFi smart contracts as part of the audit team; client names stay out of public content
+
+**Previous Role**: Blockchain / Full Stack Engineer at DeFiConnectCredit (Jun 2024 to Aug 2026)
+- Integrated Aave V3, Uniswap V3/V4, Curve, GMX in production
+- Built reusable contract libraries and SDKs
 
 **Background**:
 - UHI7 Graduate (Uniswap Hook Incubator) - Built Sentiment dynamic fee hook

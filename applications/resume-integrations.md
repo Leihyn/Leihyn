@@ -87,7 +87,7 @@ Dynamic fee hook for Uniswap v4 with protocol-level integration.
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 – Present
+### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 – Aug 2026
 
 - Architected modular smart contract systems integrating Aave v3, Uniswap v3, GMX, and Curve on Arbitrum and Base
 - Implemented cross-chain asset management reducing bridging latency by 40%

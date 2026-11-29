@@ -31,7 +31,7 @@ Backend-focused blockchain engineer with production experience building wallet i
 
 ## Professional Experience
 
-### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 - Present
+### Blockchain Engineer | DeFiConnectCredit | Remote | Jan 2025 - Aug 2026
 
 - Architected modular smart contract systems integrating Aave v3, Uniswap v3, GMX, and Curve with 99.9% uptime
 - Built reusable contract libraries reducing partner integration time by 60%

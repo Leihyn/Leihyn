@@ -11,7 +11,7 @@ DeFi protocol engineer with hands-on experience across AMMs (Uniswap v3/v4), len
 RELEVANT EXPERIENCE
 -------------------
 
-Blockchain / Full Stack Engineer | DeFiConnectCredit | Jan 2025 - Present
+Blockchain / Full Stack Engineer | DeFiConnectCredit | Jan 2025 - Aug 2026
 - Conduct protocol-level research and analysis on Aave v3, Uniswap v3/v4, Curve v1/v2, and GMX to inform production integration decisions
 - Analyze interest rate models, fee structures, liquidity dynamics, and risk parameters across DeFi protocols
 - Build internal documentation and frameworks translating protocol mechanics into actionable integration guidance
